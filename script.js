@@ -2,7 +2,6 @@ const themeSwitch = document.getElementById("theme-switch");
 const body = document.body;
 const sun = document.getElementById("sun");
 const moon = document.getElementById("moon");
-// body.classList.add("dark-Theme");
 
 themeSwitch.addEventListener("click", () => {
   const isLight = body.classList.toggle("light-Theme");
