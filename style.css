@@ -127,6 +127,7 @@ nav a:active,
 }
 .intro p {
   width: 55%;
+  font-family: "Times New Roman", Times, serif;
   padding: 1%;
 }
 .intro #hello {
@@ -145,6 +146,7 @@ nav a:active,
 }
 .intro #work {
   color: var(--fifth-color);
+  font-style: italic;
 }
 .intro button {
   padding: 1% 2%;
@@ -171,10 +173,7 @@ nav a:active,
     5px 5px 5px rgb(84, 1, 88),
     -7px 5px 5px rgb(212, 198, 217);
 }
-#about,
-#skills,
-#projects,
-#contact {
+.card {
   border: 1px solid rgba(211, 211, 211, 0.416);
   background-color: rgba(128, 128, 128, 0.075);
   padding: 1.5%;
@@ -182,22 +181,21 @@ nav a:active,
   margin: 3%;
   box-shadow: 2px 2px 2px rgba(211, 211, 211, 0.1);
 }
-#about:hover,
-#skills:hover,
-#projects:hover,
-#contact:hover {
+.card:hover {
   box-shadow: 2px 2px 2px rgba(112, 84, 126, 0.3);
 }
 #skills .skill-logo:hover,
 .project-card:hover,
 .get-in-touch:hover,
+.poem-card:hover,
 .contact-details:hover {
   box-shadow:
     2px 2px 2px rgba(112, 84, 126, 0.7),
     -2px 2px 2px rgba(87, 49, 134, 0.8);
 }
 #skills .skill-logo:hover,
-.project-card:hover {
+.project-card:hover,
+.poem-card:hover {
   transform: translateY(-5px);
   transition: 0.5s ease-in-out;
 }
@@ -214,7 +212,7 @@ nav a:active,
 #about .details {
   display: inline-flex;
   align-items: center;
-  width: 25%;
+  width: 20%;
 }
 #about .details img {
   width: 15%;
@@ -243,13 +241,15 @@ nav a:active,
   display: flex;
   justify-content: space-between;
 }
-#projects .project-card-container {
+#projects .project-card-container,
+#poem .poem-card-container {
   display: flex;
   align-items: center;
   justify-content: center;
   margin-top: 2%;
 }
-.project-card-container .project-card {
+.project-card-container .project-card,
+.poem-card-container .poem-card {
   border: 1px solid rgba(211, 211, 211, 0.416);
   background-color: rgba(128, 128, 128, 0.075);
   border-radius: 20px;
@@ -283,6 +283,26 @@ nav a:active,
   border-radius: 15px;
   border: 1px solid rgba(85, 155, 225, 0.557);
   color: rgb(184, 149, 246);
+}
+.poem-card-container {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+.poem-card {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5%;
+}
+#poem h3 {
+  text-align: center;
+  margin-bottom: 1em;
+}
+.poem-card .poem-detail {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-align: center;
+  font-style: italic;
 }
 #contact h2 {
   margin-bottom: 2%;
