@@ -293,8 +293,9 @@ nav a:active,
   box-sizing: border-box;
   flex: 1 1 300px;
   min-width: 0;
-  padding: 1.5%;
+  padding: 1%;
   border: 1px solid rgba(211, 211, 211, 0.416);
+  background-color: rgba(128, 128, 128, 0.1);
   border-radius: 10px;
 }
 #poem h3 {
@@ -306,6 +307,8 @@ nav a:active,
   overflow-wrap: anywhere;
   text-align: center;
   font-style: italic;
+  font-size: 1.2em;
+  line-height: 1.5;
 }
 #contact h2 {
   margin-bottom: 2%;
